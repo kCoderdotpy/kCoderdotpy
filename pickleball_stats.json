@@ -1,0 +1,71 @@
+{
+    "players": {
+        "Aryan": {
+            "wins": 0,
+            "losses": 1,
+            "pf": 10,
+            "pa": 12,
+            "h2h": {
+                "Kabir": {
+                    "wins": 0,
+                    "losses": 1
+                }
+            },
+            "dupr": 3.46,
+            "dupr_history": [
+                3.46
+            ]
+        },
+        "Kabir": {
+            "wins": 1,
+            "losses": 0,
+            "pf": 12,
+            "pa": 10,
+            "h2h": {
+                "Aryan": {
+                    "wins": 1,
+                    "losses": 0
+                }
+            },
+            "dupr": 3.54,
+            "dupr_history": [
+                3.54
+            ]
+        },
+        "Nipun": {
+            "wins": 0,
+            "losses": 0,
+            "pf": 0,
+            "pa": 0,
+            "h2h": {},
+            "dupr": 3.5,
+            "dupr_history": []
+        },
+        "Ankit": {
+            "wins": 0,
+            "losses": 0,
+            "pf": 0,
+            "pa": 0,
+            "h2h": {},
+            "dupr": 3.5,
+            "dupr_history": []
+        },
+        "JK": {
+            "wins": 0,
+            "losses": 0,
+            "pf": 0,
+            "pa": 0,
+            "h2h": {},
+            "dupr": 3.5,
+            "dupr_history": []
+        }
+    },
+    "match_history": [
+        {
+            "winner": "Kabir",
+            "loser": "Aryan",
+            "score": "12-10",
+            "date": "2026-07-21 19:18"
+        }
+    ]
+}
