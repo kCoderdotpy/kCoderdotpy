@@ -1,0 +1,139 @@
+{
+    "players": {
+        "Aryan": {
+            "wins": 0,
+            "losses": 2,
+            "pf": 13,
+            "pa": 23,
+            "dupr": 3.3837069056645808,
+            "dupr_history": [
+                3.47585,
+                3.3837069056645808
+            ]
+        },
+        "Kabir": {
+            "wins": 2,
+            "losses": 0,
+            "pf": 23,
+            "pa": 11,
+            "dupr": 3.6277219634998628,
+            "dupr_history": [
+                3.523,
+                3.6277219634998628
+            ]
+        },
+        "Nipun": {
+            "wins": 0,
+            "losses": 0,
+            "pf": 0,
+            "pa": 0,
+            "dupr": 3.5,
+            "dupr_history": []
+        },
+        "Ankit": {
+            "wins": 1,
+            "losses": 0,
+            "pf": 11,
+            "pa": 3,
+            "dupr": 3.5837664493958354,
+            "dupr_history": [
+                3.5837664493958354
+            ]
+        },
+        "JK": {
+            "wins": 0,
+            "losses": 1,
+            "pf": 1,
+            "pa": 11,
+            "dupr": 3.3900419383251443,
+            "dupr_history": [
+                3.3900419383251443
+            ]
+        },
+        "Nimrod": {
+            "wins": 0,
+            "losses": 0,
+            "pf": 0,
+            "pa": 0,
+            "dupr": 3.5,
+            "dupr_history": []
+        },
+        "Sanvi": {
+            "wins": 0,
+            "losses": 0,
+            "pf": 0,
+            "pa": 0,
+            "dupr": 3.5,
+            "dupr_history": []
+        },
+        "TK": {
+            "wins": 0,
+            "losses": 0,
+            "pf": 0,
+            "pa": 0,
+            "dupr": 3.6,
+            "dupr_history": []
+        },
+        "Lokesh": {
+            "wins": 0,
+            "losses": 0,
+            "pf": 0,
+            "pa": 0,
+            "dupr": 3.9,
+            "dupr_history": []
+        },
+        "Shaurya Dad": {
+            "wins": 0,
+            "losses": 0,
+            "pf": 0,
+            "pa": 0,
+            "dupr": 4.0,
+            "dupr_history": []
+        },
+        "Arjun": {
+            "wins": 0,
+            "losses": 0,
+            "pf": 0,
+            "pa": 0,
+            "dupr": 3.5,
+            "dupr_history": []
+        },
+        "Aryen": {
+            "wins": 0,
+            "losses": 0,
+            "pf": 0,
+            "pa": 0,
+            "dupr": 3.5,
+            "dupr_history": []
+        }
+    },
+    "match_history": [
+        {
+            "type": "singles",
+            "winner": "Kabir",
+            "loser": "Aryan",
+            "score": "12-10",
+            "date": "2026-06-17",
+            "winner_condition": 1.15,
+            "loser_condition": 1.05
+        },
+        {
+            "type": "singles",
+            "winner": "Ankit",
+            "loser": "Aryan",
+            "score": "11-3",
+            "date": "2026-07-22",
+            "winner_condition": 1.05,
+            "loser_condition": 1.1
+        },
+        {
+            "type": "singles",
+            "winner": "Kabir",
+            "loser": "JK",
+            "score": "11-1",
+            "date": "2026-04-12",
+            "winner_condition": 1.05,
+            "loser_condition": 1.05
+        }
+    ]
+}
